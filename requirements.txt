@@ -1,0 +1,7 @@
+streamlit
+python-dotenv
+streamlit-js-eval
+folium
+streamlit-folium
+requests
+openai
